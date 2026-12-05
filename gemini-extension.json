@@ -1,0 +1,11 @@
+{
+  "name": "hubspot-mcp-server",
+  "version": "1.1.0",
+  "description": "HubSpot for marketing agents: pipeline and lead sources beside ad spend. Read-only.",
+  "mcpServers": {
+    "sprites": {
+      "httpUrl": "https://mcp.sprites.ai/mcp",
+      "timeout": 600000
+    }
+  }
+}
